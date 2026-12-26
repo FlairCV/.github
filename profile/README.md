@@ -27,8 +27,4 @@ a CV and cover letter from your own words.
 - [**flaircv**](https://github.com/FlairCV/flaircv): the application.
 - [**flaircv-templates-oss**](https://github.com/FlairCV/flaircv-templates-oss): CV templates and AI prompts the app loads at startup.
 
-## Contributing
-
-Bug reports and pull requests are welcome. Start with the
-[contributing guide](https://github.com/FlairCV/flaircv/blob/main/CONTRIBUTING.md).
 Parts of FlairCV were created using AI.
