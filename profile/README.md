@@ -6,8 +6,7 @@
 </p>
 
 <p align="center">
-  <strong>Your whole career in one place. A tailored CV for every job.</strong><br>
-  <a href="https://flaircv.com">flaircv.com</a>
+  <strong>Your whole career in one place. A tailored CV for every job.</strong>
 </p>
 
 FlairCV is a career database first, a CV generator second. Save your experience,
@@ -15,12 +14,10 @@ accomplishments, skills and education once, or import an existing PDF or Word CV
 Paste a job listing, and FlairCV picks the experience that matches and assembles
 a CV and cover letter from your own words.
 
-## Two ways to use it
+## Self-hosting
 
-| | |
-|---|---|
-| **Self-host** | The community edition is free and open source (AGPL-3.0): a single-user Docker Compose install with your own AI key. |
-| **Hosted** | [flaircv.com](https://flaircv.com) is ready to use and billed per document, with no subscription. |
+The community edition is free and open source (AGPL-3.0): a single-user Docker
+Compose install with your own AI key. A hosted version might follow later.
 
 ## Repositories
 
